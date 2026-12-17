@@ -39,7 +39,7 @@ flowchart LR
 
 ## Privacidade e LGPD
 
-O relatório só mostra contagens agregadas por faixa de horário, dia e refeitório. Nenhuma pessoa é identificada. Os registros individuais ficam apenas na origem.
+O relatório só mostra contagens agregadas por faixa de horário, dia e refeitório. Nenhuma pessoa é identificada. Os registros individuais não aparecem no relatório.
 
 ## Telas (dados fictícios)
 

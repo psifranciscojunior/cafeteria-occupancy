@@ -39,7 +39,7 @@ flowchart LR
 
 ## Privacy and LGPD
 
-The report only shows counts aggregated by time slot, day and cafeteria. No person is identified. Individual records stay at the source only.
+The report only shows counts aggregated by time slot, day and cafeteria. No person is identified. Individual records never appear in the report.
 
 ## Screens (fictitious data)
 
